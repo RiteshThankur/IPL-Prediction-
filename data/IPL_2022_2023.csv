@@ -1,0 +1,31 @@
+match_id,season,team1,team2,venue,winner,player_of_match,runs_team1,runs_team2
+1,2020,MI,CSK,Wankhede Stadium,CSK,Rayudu,162,166
+2,2020,RR,KXIP,Sawai Mansingh Stadium,RR,Buttler,180,183
+3,2020,RCB,SRH,M Chinnaswamy Stadium,RCB,ABD,155,145
+4,2020,DC,KKR,Arun Jaitley Stadium,DC,Shaw,168,160
+5,2020,MI,RR,Wankhede Stadium,MI,Rohit Sharma,195,170
+6,2020,CSK,RCB,Chepauk Stadium,RCB,Kohli,160,162
+7,2020,KKR,MI,Eden Gardens,KKR,Russell,175,177
+8,2020,SRH,DC,Rajiv Gandhi Intl Stadium,SRH,Warner,180,175
+9,2020,KXIP,CSK,PCA Stadium,CSK,Dhoni,145,146
+10,2020,MI,RCB,Wankhede Stadium,MI,Suryakumar Yadav,200,190
+11,2021,MI,CSK,Wankhede Stadium,MI,Rohit Sharma,210,200
+12,2021,RCB,KKR,M Chinnaswamy Stadium,RCB,Kohli,180,175
+13,2021,SRH,RR,Rajiv Gandhi Intl Stadium,RR,Buttler,160,161
+14,2021,DC,KXIP,Arun Jaitley Stadium,DC,Shikhar Dhawan,190,182
+15,2021,CSK,DC,Chepauk Stadium,DC,Prithvi Shaw,150,152
+16,2021,KXIP,KKR,PCA Stadium,KKR,Gill,165,168
+17,2021,RR,RCB,Sawai Mansingh Stadium,RCB,ABD,178,180
+18,2021,KKR,SRH,Eden Gardens,KKR,Russell,185,180
+19,2021,MI,KXIP,Wankhede Stadium,MI,Pollard,195,185
+20,2021,DC,RR,Arun Jaitley Stadium,RR,Buttler,175,178
+21,2022,GT,LSG,Narendra Modi Stadium,GT,Shubman Gill,160,162
+22,2022,RR,RCB,Sawai Mansingh Stadium,RCB,Faf du Plessis,185,188
+23,2022,MI,CSK,Wankhede Stadium,CSK,Conway,180,185
+24,2022,SRH,PBKS,Rajiv Gandhi Intl Stadium,SRH,Tripathi,190,185
+25,2022,DC,GT,Arun Jaitley Stadium,GT,Miller,160,161
+26,2022,KKR,RR,Eden Gardens,RR,Samson,170,175
+27,2022,RCB,LSG,M Chinnaswamy Stadium,LSG,Krunal Pandya,175,178
+28,2022,CSK,GT,Chepauk Stadium,GT,Tewatia,155,157
+29,2022,PBKS,MI,PCA Stadium,PBKS,Livingstone,190,185
+30,2022,DC,RCB,Arun Jaitley Stadium,RCB,Dinesh Karthik,185,187
